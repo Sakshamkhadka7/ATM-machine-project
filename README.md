@@ -1,6 +1,6 @@
 Initialy this is my **first** mini project of java
 
-# ATM Machine Project with login authentication 
+# ATM :credit_card: Machine :money_with_wings: Project with login authentication 
 
 Project by : **Saksham Khadka**
 
