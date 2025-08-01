@@ -11,5 +11,9 @@ can perform all of this activities in nearby ATM machine without visiting the ba
 # Langauge used :
 1. fully java ..
 
+# Demonstration of project
+The project demonstrates the use of object oriented programming **(OOP)** principles such as inheritance,encapsulation and abstraction.
+The system uses hashMap for storing unique id and value pair,it includes input validation and formatted output 
 
-
+ # Later  
+This project is ideal for beginners learning Java and OOP concepts, and it can be extended further to support features like file-based storage, multiple account types, transaction history, and a graphical interface.
